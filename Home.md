@@ -1,3 +1,3 @@
 Welcome to the rapid wiki!
 
-@see http://[rapid-doc](http://rapid-doc.oupro.cn/).oupro.cn/
+@see [文档：rapid-doc](http://rapid-doc.oupro.cn/)
